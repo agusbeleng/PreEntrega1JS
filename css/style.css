@@ -1,0 +1,92 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.05);
+}
+
+h1 {
+  text-align: center;
+  color: #1d3a5b;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+p {
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+  color: #4a4a4a;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #0052a3;
+  transform: translateY(-2px);
+}
+
+#resultado {
+  margin-top: 20px;
+  text-align: left;
+}
+
+#listaInversiones {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+#listaInversiones li {
+  background-color: #f0f4ff;
+  margin: 8px 0;
+  padding: 14px 18px;
+  border-left: 5px solid #0066cc;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#listaInversiones li span {
+  color: #1d3a5b;
+  font-weight: bold;
+}
+
+canvas {
+  display: block;
+  margin: 30px auto 0 auto;
+  max-width: 100%;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+}
